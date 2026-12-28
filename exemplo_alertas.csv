@@ -1,0 +1,8 @@
+timestamp,service,alert,severity,host
+2026-12-27T10:02:00-03:00,api-pedidos,DatabaseUnreachable,warning,api-02
+2026-12-27T10:00:00-03:00,api-pedidos,DatabaseUnreachable,error,api-01
+2026-12-27T10:04:00-03:00,pagamentos,HighLatency,warning,pay-01
+2026-12-27T10:08:00-03:00,api-pedidos,DatabaseUnreachable,critical,api-03
+2026-12-27T10:10:00-03:00,pagamentos,HighLatency,error,pay-02
+2026-12-27T10:17:00-03:00,api-pedidos,DatabaseUnreachable,error,api-01
+2026-12-27T10:35:00-03:00,api-pedidos,DatabaseUnreachable,warning,api-02
