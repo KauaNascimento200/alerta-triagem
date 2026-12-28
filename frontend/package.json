@@ -1,0 +1,21 @@
+{
+  "name": "alerta-triagem-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "test": "node --test src/api.test.js",
+    "test:render": "vite build --ssr src/App.jsx --outDir .preview-render && node --test src/render.test.js"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "vite": "8.4.6"
+  }
+}
